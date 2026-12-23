@@ -25,7 +25,7 @@ Full Stack Engineer | DevOps Engineer | GNSS Engineer
 
 I'm a **Software & Cloud Engineer at QVISE GLOBALS**, passionate about building scalable software, cloud infrastructure, and intelligent systems.
 
-* 🔭 **Currently working on:** GNSS Simulator & Receiver using **Python + C++**
+* 🔭 **Currently working on:** GNSS Simulator & Receiver using **Python && C++**
 * ☁️ **Currently learning:** DevOps, AWS, Docker & Kubernetes
 * 💻 **Specialized in:** Full Stack Development, Cloud Engineering & Firmware Development
 * 🚀 **Interested in:** Distributed Systems, Cloud Infrastructure, Embedded Systems & Open Source
