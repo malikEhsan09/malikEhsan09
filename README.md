@@ -31,7 +31,7 @@ I'm a **Software & Cloud Engineer at QVISE GLOBALS**, passionate about building 
 * 🚀 **Interested in:** Distributed Systems, Cloud Infrastructure, Embedded Systems & Open Source
 * 🤝 **Open to:** Collaborating on interesting **open-source and software engineering projects**
 * 🌐 **Portfolio:** [Ehsan Portfolio](https://ehsan-portfolio-umber.vercel.app/)
-* 📫 **Email:** [ehsanahmed1222001@gmail.com](mailto:ehsanahmed1222001@gmail.com)
+* 📫 **Email:** [ehsanahmed1222001@gmail.com](mailto:ehsanahmed1222001@gmail.com) && [ehsan.ahmed@qvise.com](mailto:ehsan.ahmed@qvise.com)
 
 <br clear="right"/>
 
