@@ -23,7 +23,7 @@ Full Stack Engineer | DevOps Engineer | GNSS Engineer
 
 <img align="right" alt="Coding" width="360" src="https://raw.githubusercontent.com/hasibul-hasan-shuvo/hasibul-hasan-shuvo/main/images/coding-boy.gif">
 
-I'm a **Software & Cloud Engineer at QVISE Pvt Ltd**, passionate about building scalable software, cloud infrastructure, and intelligent systems.
+I'm a **Software & Cloud Engineer at QVISE GLOBALS**, passionate about building scalable software, cloud infrastructure, and intelligent systems.
 
 * 🔭 **Currently working on:** GNSS Simulator & Receiver using **Python + C++**
 * ☁️ **Currently learning:** DevOps, AWS, Docker & Kubernetes
